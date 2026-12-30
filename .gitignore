@@ -1,0 +1,14 @@
+.env
+.venv/
+checkpoints/
+runs/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/*.parquet
+*.safetensors
+*.pt
+*.bin
+
+wandb/
+.pytest_cache/
